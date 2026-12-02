@@ -1,0 +1,40 @@
+# China (mainland) playbook
+
+Language: Simplified Chinese (简体中文). Always search the Chinese brand name (中文名) as well as any Latin name. Many brands have a distinct Chinese name, and Chinese shoppers search by it.
+
+## Where locals actually look
+
+| Purpose | Site | Notes |
+|---|---|---|
+| Main stores, sales volume, Q&A | JD.com 京东 (jd.com), Tmall 天猫 / Taobao 淘宝 (tmall.com, taobao.com), Pinduoduo 拼多多 | Official flagship = 官方旗舰店 / 自营. "已售 10万+" sales counts and 追评 (follow-up reviews) are useful. Pages often need login: use search snippets. |
+| Honest long-form reviews | Zhihu 知乎 (zhihu.com) | Q&A. Search `<品牌> 怎么样`, `<品牌> 智商税`. Beware answers that end in a purchase link (带货). |
+| Deals and real buyer reports | SMZDM 什么值得买 (smzdm.com) | Price history, deal posts, 晒单 (buyer posts) with comments. Strong for electronics and appliances. |
+| Community, anti-hype groups | Douban 豆瓣 (douban.com) groups (小组), Baidu Tieba 百度贴吧 | Douban groups are often blunt about scams and 假洋牌. |
+| Lifestyle / beauty buzz | Xiaohongshu 小红书 (xiaohongshu.com, "RED") | Heavily sponsored. Use it to gauge buzz, not truth. Search `<品牌> 避雷`, `<品牌> 踩雷`, and look for posts by ordinary accounts. |
+| Video reviews and teardowns | Bilibili 哔哩哔哩 (bilibili.com), Douyin 抖音 | Bilibili teardown and lab-test channels are good for electronics and cosmetics ingredient tests. |
+| Restaurants and local shops | Dianping 大众点评 / Meituan 美团 | See `category-traps.md` for fake-review signs. |
+| Price history | Manmanbuy 慢慢买 (manmanbuy.com), SMZDM | Check whether a "discount" is real. |
+
+## Regulators and hard records
+
+| What | Where | How |
+|---|---|---|
+| Cosmetics registration and notification | NMPA 国家药品监督管理局 (nmpa.gov.cn), "化妆品注册备案信息" query | Domestic products are 国产 (备案号 like 粤G妆网备字…). Imports are 进口 (国妆网备进字… / 国妆特进字…). A "Japanese" or "French" brand filed as **国产** = made in China. "Special" cosmetics (whitening, sunscreen, hair dye) need 特证. |
+| Health food (保健食品) | SAMR special-food query (特殊食品信息查询平台) | Real health food carries the blue-hat mark (蓝帽子) with 国食健注/国食健备 numbers. Ordinary food sold as "health" product has none, so it cannot legally claim health benefits. |
+| Company registry | National Enterprise Credit Information Publicity System 国家企业信用信息公示系统 (gsxt.gov.cn); Tianyancha 天眼查 / Qichacha 企查查 for quick lookups | Check founding date, registered capital, address, shareholders, penalties (行政处罚), and whether the "foreign" brand is owned by a Chinese company. |
+| Trademarks | CNIPA 中国商标网 (sbj.cnipa.gov.cn) | Who owns the Chinese trademark and since when. |
+| Complaints | Black Cat Complaints 黑猫投诉 (tousu.sina.com.cn), 12315 | Search the brand. Note the volume and the top recurring complaint types. |
+| Quality spot checks | SAMR and provincial 市场监督管理局 抽检 notices | Search `<品牌> 抽检 不合格`. |
+
+## Search keywords (Chinese)
+
+- Negative: `避雷` `踩雷` `智商税` `劝退` `后悔` `翻车` `差评` `缺点` `过敏` `烂脸` `闷痘` `搓泥` `没效果` `假货` `平替`
+- Fake-foreign check: `<品牌> 假洋牌` `<品牌> 哪国的` `<品牌> 国产` `<品牌> 代工` `<品牌> 贴牌` `<品牌> 日本官网`
+- Long-term: `<品牌> 用了一个月` `<品牌> 追评` `<品牌> 长期使用`
+- Price: `<品牌> 历史低价` `<品牌> 多少钱`
+
+## Local quirks
+
+- 假洋牌 (fake-foreign brands) are common. Classic pattern: Chinese company, shell company in Japan/Korea/Europe, foreign-language packaging, made by a Chinese contract factory (代工厂). Read the back label: 生产企业 / 受托生产企业 / 委托方 / 原产国.
+- 跨境 (cross-border e-commerce) listings may carry no Chinese registration. That is legal, but there is less recourse if something goes wrong.
+- For a non-Chinese user checking a Chinese brand: Chinese reviewers are usually the most detailed source, especially on SMZDM, Zhihu and Bilibili. A Chinese brand marketed abroad as "German engineering" or similar is worth flagging.
