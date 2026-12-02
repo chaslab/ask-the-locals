@@ -42,7 +42,15 @@ From the photo, link or text, get:
 
 Load the playbook for the **home country** and for the **user's country**. Each one lists the sites locals actually use, which of those block bots, and the words locals actually search with. Use them; don't guess.
 
-**Search like a local:** use the local language *and* the search engine locals use. For example, Baidu for China, Naver for Korea, Google or Yahoo! JAPAN for Japan. A Korean brand searched in Chinese on a Chinese engine finds nothing useful.
+### Search like a local (the most important step; don't rush it)
+
+1. **The query language matters more than the engine.** Type what a local would type: the native-script brand name plus the local words from the playbook's keyword list (e.g. `토리든 내돈내산 후기`, `ナチュリエ 口コミ 微妙`, `珀莱雅 避雷`). A Korean product searched only in English or Chinese finds almost nothing locals wrote.
+2. **Your built-in web search is fine as the base.** Google is Japan's main engine. With local-language queries, Google and other global engines also reach a lot of Korean and Chinese review sites.
+3. **Some local content is walled off.** Naver Blog/Cafe in Korea and Xiaohongshu, Douyin and WeChat in China are poorly indexed by global engines. To reach them:
+   - try `site:` queries;
+   - if you can open URLs, open the local engine's results page directly (`https://search.naver.com/search.naver?query=…`, `https://www.baidu.com/s?wd=…`);
+   - otherwise use the well-indexed local sites the playbook lists as fallbacks.
+4. **Run at least three local-language searches per home market**: general reputation (口コミ / 후기 / 评价), negatives (playbook list), and fake/origin.
 
 `references/countries/` contains `china.md`, `japan.md`, `korea.md`, `usa.md` and `europe.md`. Also skim `references/category-traps.md`.
 
@@ -150,7 +158,7 @@ If you have **no web access at all**, say so first. Give what you can from the p
 
 Language: Simplified Chinese (简体中文). Always search the Chinese brand name (中文名) as well as any Latin name. Many brands have a distinct Chinese name, and Chinese shoppers search by it.
 
-Search engine: **Baidu 百度** (baidu.com) for Chinese-language results. Google indexes Chinese social platforms poorly, so use a Chinese query on Baidu, or `site:` searches, to reach them.
+Search engine: **Baidu 百度** (baidu.com) is what Chinese users search with. Chinese-language queries on Google or Bing still reach SMZDM, news sites, Douyin video pages and some Zhihu. Xiaohongshu is a closed app and poorly indexed everywhere: try `site:xiaohongshu.com` or `<品牌> 小红书 避雷`, and if little comes back, say so rather than guess. If you can open URLs, try `https://www.baidu.com/s?wd=<中文>`.
 
 ## Where locals actually look
 
@@ -243,7 +251,7 @@ Languages vary: German, French, Italian, Spanish and so on. Search in the langua
 
 Language: Japanese (日本語). Search the katakana/kanji brand name as it appears on Japanese packaging (e.g. `ファンケル`, `資生堂`). A "Japanese brand" with no katakana/kanji usage anywhere in Japan is a red flag.
 
-Search engine: Google with a Japanese query (google.co.jp), or Yahoo! JAPAN (yahoo.co.jp). Social: X (Twitter) is huge in Japan for real-time product talk, so search the katakana name there too.
+Search engine: **Google is Japan's main engine** (Yahoo! JAPAN search is powered by Google too), so a Japanese-language query on your normal search works well. LIPS and @cosme reviews are well indexed. Social: X (Twitter) is huge in Japan for real-time product talk, so search the katakana name there too.
 
 ## Where locals actually look
 
@@ -294,7 +302,7 @@ Search engine: Google with a Japanese query (google.co.jp), or Yahoo! JAPAN (yah
 
 Language: Korean (한국어). Search the Hangul brand name (e.g. `라운드랩`, `토리든`). A "K-beauty" brand with no Hangul presence in Korea is a red flag.
 
-Search engine: **Naver 네이버** (naver.com) is where Koreans search. Blogs, Cafe communities, shopping and Knowledge iN all live there, and Google sees little of it. Use a Korean query on Naver (or `site:blog.naver.com` on Google if Naver blocks you). Daum is second.
+Search engine: **Naver 네이버** (naver.com) is still Korea's #1, and Google is a strong #2. Naver Blog/Cafe posts are only partly visible to Google. Korean-language queries on Google still find a lot, especially on Glowpick and Unpa (below). If you can open URLs, try `https://search.naver.com/search.naver?query=<한글>` (it often blocks bots).
 
 ## Where locals actually look
 
@@ -304,6 +312,7 @@ Search engine: **Naver 네이버** (naver.com) is where Koreans search. Blogs, C
 | Beauty retail presence and rankings | Olive Young 올리브영 (oliveyoung.co.kr) | The dominant health and beauty store chain. Being stocked and ranked here is a strong "real brand" signal. Check the 랭킹 and the review count. **Usually blocks bots (403)**. Use search snippets, Hwahae, or the Olive Young Awards press releases (cjnews.cj.net). |
 | Price comparison | Danawa 다나와 (danawa.com), Naver Shopping 네이버 쇼핑, 11st 11번가 (11st.co.kr), Musinsa 무신사 (beauty) | Danawa **product pages** (`prod.danawa.com/info/?pcode=`, found via search) are fetchable and show the lowest price, shipping and seller count. Its search page and Naver Shopping usually block bots. |
 | Main store | Coupang 쿠팡 (coupang.com), SSG, Gmarket | Huge review counts. Watch for "this review was written with free product" style disclosures. Usually block bots, so use `site:` search snippets. |
+| Beauty review sites that search engines index well | Glowpick 글로우픽 (glowpick.com), Unpa 언니의파우치 (unpa.me) | Large Korean user-review bases. They show up reliably for Korean queries on Google/Bing, so they are the best fallback when Naver and Olive Young block you. |
 | Blogs and communities | Naver Blog / Cafe (blog.naver.com, cafe.naver.com), theqoo 더쿠, Clien 클리앙 (tech), Ppomppu 뽐뿌 (deals) | Naver blogs are full of sponsored reviews (체험단). Prefer posts tagged `내돈내산` ("bought with my own money"). |
 | Restaurants | Naver Map / Naver Place reviews, Kakao Map | Google Maps is weak in Korea. Use Naver. |
 

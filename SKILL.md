@@ -37,7 +37,15 @@ From the photo, link or text, get:
 
 Load the playbook for the **home country** and for the **user's country**. Each one lists the sites locals actually use, which of those block bots, and the words locals actually search with. Use them; don't guess.
 
-**Search like a local:** use the local language *and* the search engine locals use. For example, Baidu for China, Naver for Korea, Google or Yahoo! JAPAN for Japan. A Korean brand searched in Chinese on a Chinese engine finds nothing useful.
+### Search like a local (the most important step; don't rush it)
+
+1. **The query language matters more than the engine.** Type what a local would type: the native-script brand name plus the local words from the playbook's keyword list (e.g. `토리든 내돈내산 후기`, `ナチュリエ 口コミ 微妙`, `珀莱雅 避雷`). A Korean product searched only in English or Chinese finds almost nothing locals wrote.
+2. **Your built-in web search is fine as the base.** Google is Japan's main engine. With local-language queries, Google and other global engines also reach a lot of Korean and Chinese review sites.
+3. **Some local content is walled off.** Naver Blog/Cafe in Korea and Xiaohongshu, Douyin and WeChat in China are poorly indexed by global engines. To reach them:
+   - try `site:` queries;
+   - if you can open URLs, open the local engine's results page directly (`https://search.naver.com/search.naver?query=…`, `https://www.baidu.com/s?wd=…`);
+   - otherwise use the well-indexed local sites the playbook lists as fallbacks.
+4. **Run at least three local-language searches per home market**: general reputation (口コミ / 후기 / 评价), negatives (playbook list), and fake/origin.
 
 `references/countries/` contains `china.md`, `japan.md`, `korea.md`, `usa.md` and `europe.md`. Also skim `references/category-traps.md`.
 

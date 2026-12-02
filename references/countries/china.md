@@ -2,7 +2,7 @@
 
 Language: Simplified Chinese (简体中文). Always search the Chinese brand name (中文名) as well as any Latin name. Many brands have a distinct Chinese name, and Chinese shoppers search by it.
 
-Search engine: **Baidu 百度** (baidu.com) for Chinese-language results. Google indexes Chinese social platforms poorly, so use a Chinese query on Baidu, or `site:` searches, to reach them.
+Search engine: **Baidu 百度** (baidu.com) is what Chinese users search with. Chinese-language queries on Google or Bing still reach SMZDM, news sites, Douyin video pages and some Zhihu. Xiaohongshu is a closed app and poorly indexed everywhere: try `site:xiaohongshu.com` or `<品牌> 小红书 避雷`, and if little comes back, say so rather than guess. If you can open URLs, try `https://www.baidu.com/s?wd=<中文>`.
 
 ## Where locals actually look
 

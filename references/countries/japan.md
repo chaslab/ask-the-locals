@@ -2,7 +2,7 @@
 
 Language: Japanese (日本語). Search the katakana/kanji brand name as it appears on Japanese packaging (e.g. `ファンケル`, `資生堂`). A "Japanese brand" with no katakana/kanji usage anywhere in Japan is a red flag.
 
-Search engine: Google with a Japanese query (google.co.jp), or Yahoo! JAPAN (yahoo.co.jp). Social: X (Twitter) is huge in Japan for real-time product talk, so search the katakana name there too.
+Search engine: **Google is Japan's main engine** (Yahoo! JAPAN search is powered by Google too), so a Japanese-language query on your normal search works well. LIPS and @cosme reviews are well indexed. Social: X (Twitter) is huge in Japan for real-time product talk, so search the katakana name there too.
 
 ## Where locals actually look
 

@@ -2,7 +2,7 @@
 
 Language: Korean (한국어). Search the Hangul brand name (e.g. `라운드랩`, `토리든`). A "K-beauty" brand with no Hangul presence in Korea is a red flag.
 
-Search engine: **Naver 네이버** (naver.com) is where Koreans search. Blogs, Cafe communities, shopping and Knowledge iN all live there, and Google sees little of it. Use a Korean query on Naver (or `site:blog.naver.com` on Google if Naver blocks you). Daum is second.
+Search engine: **Naver 네이버** (naver.com) is still Korea's #1, and Google is a strong #2. Naver Blog/Cafe posts are only partly visible to Google. Korean-language queries on Google still find a lot, especially on Glowpick and Unpa (below). If you can open URLs, try `https://search.naver.com/search.naver?query=<한글>` (it often blocks bots).
 
 ## Where locals actually look
 
@@ -12,6 +12,7 @@ Search engine: **Naver 네이버** (naver.com) is where Koreans search. Blogs, C
 | Beauty retail presence and rankings | Olive Young 올리브영 (oliveyoung.co.kr) | The dominant health and beauty store chain. Being stocked and ranked here is a strong "real brand" signal. Check the 랭킹 and the review count. **Usually blocks bots (403)**. Use search snippets, Hwahae, or the Olive Young Awards press releases (cjnews.cj.net). |
 | Price comparison | Danawa 다나와 (danawa.com), Naver Shopping 네이버 쇼핑, 11st 11번가 (11st.co.kr), Musinsa 무신사 (beauty) | Danawa **product pages** (`prod.danawa.com/info/?pcode=`, found via search) are fetchable and show the lowest price, shipping and seller count. Its search page and Naver Shopping usually block bots. |
 | Main store | Coupang 쿠팡 (coupang.com), SSG, Gmarket | Huge review counts. Watch for "this review was written with free product" style disclosures. Usually block bots, so use `site:` search snippets. |
+| Beauty review sites that search engines index well | Glowpick 글로우픽 (glowpick.com), Unpa 언니의파우치 (unpa.me) | Large Korean user-review bases. They show up reliably for Korean queries on Google/Bing, so they are the best fallback when Naver and Olive Young block you. |
 | Blogs and communities | Naver Blog / Cafe (blog.naver.com, cafe.naver.com), theqoo 더쿠, Clien 클리앙 (tech), Ppomppu 뽐뿌 (deals) | Naver blogs are full of sponsored reviews (체험단). Prefer posts tagged `내돈내산` ("bought with my own money"). |
 | Restaurants | Naver Map / Naver Place reviews, Kakao Map | Google Maps is weak in Korea. Use Naver. |
 
