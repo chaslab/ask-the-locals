@@ -21,6 +21,7 @@ Language: English.
 | Recalls and warnings (food, drugs, cosmetics, supplements) | FDA (fda.gov): Recalls, Warning Letters | Search `"<brand>" warning letter site:fda.gov`. |
 | Consumer product recalls | CPSC (cpsc.gov) | Electronics, appliances, toys, batteries. |
 | Deceptive marketing | FTC (ftc.gov) cases and press releases | Fake reviews, unsupported health claims. |
+| Market access / import limits | FCC Covered List and FCC ID search; tariffs; CBP detentions | Search `"<brand>" FCC covered list` and `"<brand>" import ban <year>`. Models authorized earlier may stay legal while new ones are barred. Drones over 249 g need FAA registration and Remote ID. |
 | Company registry | State Secretary of State business search; OpenCorporates (opencorporates.com) as an aggregator | A "US brand" with only a registered-agent address = shell. |
 | Trademarks | USPTO trademark search (tmsearch.uspto.gov) | Owner name and country. Many Amazon brands are owned by overseas companies. That is not fake, but note it. |
 

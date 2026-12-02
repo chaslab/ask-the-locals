@@ -15,6 +15,7 @@ Language: Simplified Chinese (简体中文). Always search the Chinese brand nam
 | Video reviews and teardowns | Bilibili 哔哩哔哩 (bilibili.com), Douyin 抖音 | Bilibili teardown and lab-test channels are good for electronics and cosmetics ingredient tests. |
 | Restaurants and local shops | Dianping 大众点评 / Meituan 美团 | See `category-traps.md` for fake-review signs. |
 | Price history | Manmanbuy 慢慢买 (manmanbuy.com), SMZDM | Check whether a "discount" is real. |
+| Specs, reference price, dealer quotes | ZOL 中关村在线 (detail.zol.com.cn), IT之家 (ithome.com), ifanr 爱范儿 | **These load from abroad.** Use them as the fallback when JD, Zhihu, Tieba, Bilibili or SMZDM search block you. |
 
 ## Regulators and hard records
 
@@ -35,6 +36,8 @@ Language: Simplified Chinese (简体中文). Always search the Chinese brand nam
 - Price: `<品牌> 历史低价` `<品牌> 多少钱`
 
 ## Local quirks
+
+- From outside China, Zhihu, Tieba, Bilibili search, JD search, SMZDM search and 黑猫 search usually block bots. What still works: SMZDM single `/p/` posts, individual 黑猫 complaint pages, news sites, ZOL and IT之家. Brand sites (e.g. dji.com/cn) may redirect to the visitor's own country.
 
 - 假洋牌 (fake-foreign brands) are common. Classic pattern: Chinese company, shell company in Japan/Korea/Europe, foreign-language packaging, made by a Chinese contract factory (代工厂). Read the back label: 生产企业 / 受托生产企业 / 委托方 / 原产国.
 - 跨境 (cross-border e-commerce) listings may carry no Chinese registration. That is legal, but there is less recourse if something goes wrong.
