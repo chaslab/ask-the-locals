@@ -72,6 +72,8 @@ ask-the-locals/
 
 ## Honest limits
 
+- **The answers come from your AI, not from this project.** This repo is only a checklist and a list of public websites. Your AI does the searching and writes its own judgement, which can be wrong. Always check the links it gives you before deciding.
+
 - The AI can only find what is publicly searchable. Some shopping sites block bots, and the skill tells the AI to say so rather than guess.
 - Prices are snapshots on the day of the check.
 - This is research help, not medical, legal or financial advice. For supplements and medication interactions, ask a pharmacist or doctor.
