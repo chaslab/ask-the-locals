@@ -69,9 +69,20 @@ The single most powerful check. A genuine brand from country X **leaves traces i
 
 1. Search the brand **in the home-country language** on the home market's main store and review sites (see the country playbook).
 2. Look for: number of local reviews, local rankings/awards, local retail presence (drugstores, department stores, official store), local price.
-3. Check the company registry of the claimed home country: does the company exist? When was it founded? Is the address a virtual office or tiny shell? Is its capital trivial?
+3. **Dig into the company behind it** — every company named on the label or the official site (brand owner, manufacturer, importer), in the registry of its own country (see playbooks):
+   - Founding date vs the brand story ("since 1920" but the company was founded in 2021).
+   - Registered capital. In China, separate 认缴 (subscribed) from 实缴 (actually paid-in). A tiny or unpaid capital behind a "luxury" image is a mismatch.
+   - Address (virtual office or formation agent?), headcount if shown, and the number of brands it runs (a trading company that launches a new "imported" brand every year).
+   - Shareholders and parent company: is the "Japanese/Korean/French" company owned by a company in another country?
+   - Lawsuits, penalties, abnormal-operation listings (经营异常), deregistered predecessor companies.
+   Long history and real scale earn some trust. A shell company dressed as a big brand does not.
 4. Check the label: is the manufacturer actually in the claimed country, or is it a contract factory elsewhere with the foreign entity only as "brand owner"?
 5. Check brand age: trademark filing dates, domain age, earliest press. Compare with any "100-year heritage" or "decades of research" claim.
+6. **Copycat check** — is it imitating a famous brand?
+   - Compare the name, logo, packaging shape, colours and product line-up with well-known brands in the same category. Look for near-identical names (one letter changed, the same name in another script, "<famous name> + suffix"), look-alike bottles, and borrowed hero-product names.
+   - Use reverse image search (Google Lens, Bing, Yandex, Baidu 识图) on the product photo to see whether it is a relabelled generic or a copy of another product.
+   - Search trademark disputes: `"<brand>" trademark infringement`, `<品牌> 侵权 / 傍名牌 / 山寨`, `<brand> 類似品 / パクリ`, `<brand> 짝퉁 / 카피`.
+   - If it copies a famous brand, name the original and say whether the copy is a legal "dupe" (open imitation at a low price) or a misleading knock-off (designed to be mistaken for the original).
 
 Classify:
 
@@ -80,6 +91,7 @@ Classify:
 | Strong native presence, real local company, sold in local mainstream retail | **Genuine local brand** (note: big / mid / niche at home) |
 | Exists at home but tiny, mostly sold abroad | **Export-focused brand** — not fake, but its "famous in X" story is inflated |
 | Almost no native-language trace; registered recently or as a shell abroad; made in a different country; sold mainly in one foreign market | **Likely fake-foreign brand** (e.g. 假洋牌) — say so plainly |
+| Name/packaging closely imitates a famous brand | **Copycat** — name the original brand |
 
 Also catch the reverse: a product sold abroad as "local-made" or "premium" that locals regard as a cheap mass-market item.
 
@@ -121,7 +133,7 @@ Use this structure, in the user's language. Keep it tight: facts, numbers, links
 
 **What it is**: brand (original-script name), product, variant, claimed origin vs actual maker.
 
-**1. Is it really from there?** home-turf presence, company and maker check, label (genuine / export-focused / likely fake-foreign).
+**1. Is it really from there?** home-turf presence, company behind it (founded, capital, owner), maker on label, copycat check → label (genuine / export-focused / likely fake-foreign / copycat).
 
 **2. Price check** (rate: 1 XXX = Y ZZZ, date)
 | Market | Price | In your currency | Source |
