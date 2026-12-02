@@ -7,7 +7,7 @@
 
 An open-source, text-only **AI skill** for pre-purchase due diligence. Give your AI a product photo, a label, a shopping link or just a brand name. It searches the product's **home market in the local language**, then tells you:
 
-- **Is it really from there?** A "Japanese" brand that no one in Japan has heard of, or a "Korean" cream with zero Korean reviews, is probably a fake-foreign brand.
+- **Is it really from there, and who is behind it?** A "Japanese" brand that no one in Japan has heard of, or a "Korean" cream with zero Korean reviews, is probably a fake-foreign brand.
 - **Are you paying an "info tax"?** The same item's price at home vs in your market, converted at today's rate.
 - **What do the locals say?** Real complaints from @cosme, Hwahae, Zhihu, Reddit, 価格.com and others, translated, with the noise filtered out.
 - **Any red flags on record?** Recalls, regulator warnings, registration databases, complaint platforms.
@@ -62,7 +62,7 @@ ask-the-locals/
 
 ## The five checks
 
-1. **Home-turf presence test.** Does the brand exist in its claimed home country? This uses native-language reviews, local retail, the local company registry, trademarks and brand age.
+1. **Home-turf presence test.** Does the brand exist in its claimed home country? This uses native-language reviews, local retail, trademarks and brand age, plus the **company behind it** (founding date, registered capital, owner, penalties) and a **copycat check** (is the name or packaging imitating a famous brand?).
 2. **Price across borders.** The same variant at home vs in your market, with tax and version differences taken into account.
 3. **Records.** Regulators, recalls, registrations and complaint platforms.
 4. **What locals say.** Honest community sites, negative-keyword searches in the local language, fake-review filtering, and long-term follow-ups.
