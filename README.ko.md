@@ -31,6 +31,8 @@ ChatGPT, Claude, Gemini, Grok 등 웹 검색이 되는 AI면 됩니다.
 
 팁: 저장소 첫 페이지가 아니라 위의 **raw** 링크를 보내세요. 웹 검색 스위치가 있다면 켜 주세요.
 
+**AI가 링크를 못 연다면?** [`ask-the-locals-all-in-one.md`](https://raw.githubusercontent.com/chaslab/ask-the-locals/main/ask-the-locals-all-in-one.md)(전체가 들어 있는 파일 하나)를 내려받아 AI에 업로드하고 "이 스킬대로 해줘"라고 하세요.
+
 ## 에이전트 사용자 설치
 
 Claude Code, Codex, Antigravity 등 `SKILL.md`를 지원하는 에이전트용:

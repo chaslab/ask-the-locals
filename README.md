@@ -33,6 +33,8 @@ Works with ChatGPT, Claude, Gemini, Grok, DeepSeek, Kimi, Doubao, and any assist
 
 Tip: use the **raw** link above, not the repo homepage, so the AI reads the actual instructions. Turn on web search or browsing if your app has a switch for it.
 
+**AI can't open links?** Download [`ask-the-locals-all-in-one.md`](https://raw.githubusercontent.com/chaslab/ask-the-locals/main/ask-the-locals-all-in-one.md) (everything in one file), upload it to your AI, and say "follow this skill".
+
 ## Install: agent users
 
 For Claude Code, Codex, Antigravity, and other agents that support `SKILL.md` skills:

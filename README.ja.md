@@ -31,6 +31,8 @@ ChatGPT、Claude、Gemini、Grok など、ウェブ検索ができる AI なら 
 
 ヒント：リポジトリのトップページではなく、上の **raw** リンクを送ってください。ウェブ検索のスイッチがあればオンに。
 
+**AI がリンクを開けない場合**：[`ask-the-locals-all-in-one.md`](https://raw.githubusercontent.com/chaslab/ask-the-locals/main/ask-the-locals-all-in-one.md)（全部入りの 1 ファイル）をダウンロードして AI にアップロードし、「このスキルに従って」と伝えてください。
+
 ## エージェント向けインストール
 
 Claude Code、Codex、Antigravity など `SKILL.md` に対応したエージェント向け：

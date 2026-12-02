@@ -31,6 +31,8 @@ ChatGPT、Claude、Gemini、Grok、DeepSeek、Kimi、豆包都可以，只要能
 
 小提示：一定要发上面这个 **raw** 链接，不要发仓库首页，这样 AI 读到的才是完整规则。App 里如果有"联网搜索"开关，记得打开。
 
+**AI 打不开链接？** 下载 [`ask-the-locals-all-in-one.md`](https://raw.githubusercontent.com/chaslab/ask-the-locals/main/ask-the-locals-all-in-one.md)（全部内容合成一个文件），上传给 AI，跟它说"按这个 skill 执行"即可。
+
 ## Agent 用户安装
 
 适用于 Claude Code、Codex、Antigravity 等支持 `SKILL.md` 的 Agent：
