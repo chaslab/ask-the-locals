@@ -6,10 +6,10 @@ Language: Korean (한국어). Search the Hangul brand name (e.g. `라운드랩`,
 
 | Purpose | Site | Notes |
 |---|---|---|
-| Cosmetics ingredients and reviews | Hwahae 화해 (hwahae.co.kr) | Korea's main cosmetics app. Ingredient analysis, rankings, and large review counts. A K-beauty brand that Koreans use will be on Hwahae. |
-| Beauty retail presence and rankings | Olive Young 올리브영 (oliveyoung.co.kr) | The dominant health and beauty store chain. Being stocked and ranked here is a strong "real brand" signal. Check the 랭킹 and the review count. |
-| Price comparison | Naver Shopping 네이버 쇼핑 (search.shopping.naver.com), Danawa 다나와 (danawa.com) | Naver for most goods; Danawa is the electronics price-comparison standard, with detailed specs. |
-| Main store | Coupang 쿠팡 (coupang.com) | Huge review counts. Watch for "this review was written with free product" style disclosures. |
+| Cosmetics ingredients and reviews | Hwahae 화해 (hwahae.co.kr) | Korea's main cosmetics app. Ingredient analysis, rankings, and large review counts. A K-beauty brand that Koreans use will be on Hwahae. **Bot-friendly**: `https://www.hwahae.co.kr/search?q=<한글>` returns rating, review count and price. "No match" here is strong evidence for a fake-Korean brand. |
+| Beauty retail presence and rankings | Olive Young 올리브영 (oliveyoung.co.kr) | The dominant health and beauty store chain. Being stocked and ranked here is a strong "real brand" signal. Check the 랭킹 and the review count. **Usually blocks bots (403)**. Use search snippets, Hwahae, or the Olive Young Awards press releases (cjnews.cj.net). |
+| Price comparison | Danawa 다나와 (danawa.com), Naver Shopping 네이버 쇼핑, 11st 11번가 (11st.co.kr), Musinsa 무신사 (beauty) | Danawa **product pages** (`prod.danawa.com/info/?pcode=`, found via search) are fetchable and show the lowest price, shipping and seller count. Its search page and Naver Shopping usually block bots. |
+| Main store | Coupang 쿠팡 (coupang.com), SSG, Gmarket | Huge review counts. Watch for "this review was written with free product" style disclosures. Usually block bots, so use `site:` search snippets. |
 | Blogs and communities | Naver Blog / Cafe (blog.naver.com, cafe.naver.com), theqoo 더쿠, Clien 클리앙 (tech), Ppomppu 뽐뿌 (deals) | Naver blogs are full of sponsored reviews (체험단). Prefer posts tagged `내돈내산` ("bought with my own money"). |
 | Restaurants | Naver Map / Naver Place reviews, Kakao Map | Google Maps is weak in Korea. Use Naver. |
 
@@ -20,7 +20,7 @@ Language: Korean (한국어). Search the Hangul brand name (e.g. `라운드랩`,
 | Cosmetics, drugs, recalls | MFDS 식품의약품안전처 (mfds.go.kr) | Recalls and violations. Functional cosmetics (기능성화장품: whitening, wrinkle, UV) must be reviewed or reported. |
 | Health functional foods | Food Safety Korea 식품안전나라 (foodsafetykorea.go.kr) | Real 건강기능식품 carry the official mark and an approved functional claim. Ordinary food has neither. |
 | Consumer complaints and tests | Korea Consumer Agency 한국소비자원 (kca.go.kr), 1372 consumer counseling | Product test results and safety alerts. |
-| Company registry and filings | Supreme Court registry 인터넷등기소 (iros.go.kr); DART (dart.fss.or.kr) for larger or listed companies | Founding date and address. A "Korean" brand owned by a tiny recently registered company with an overseas parent = check further. |
+| Company registry and filings | Business news first: search `<brand> 매출 설립 최대주주` (revenue, founding, largest shareholder). DART (dart.fss.or.kr) for larger or listed companies; 인터넷등기소 (iros.go.kr) needs login and payment. | Founding date and owner. A "Korean" brand owned by a tiny recently registered company with an overseas parent = check further. |
 | Trademarks | KIPRIS (kipris.or.kr) | Korean trademark owner and filing date. |
 
 ## Search keywords (Korean)
@@ -35,4 +35,6 @@ Language: Korean (한국어). Search the Hangul brand name (e.g. `라운드랩`,
 
 - Many K-beauty brands sell different versions for export or for China. Compare the Korean Olive Young listing with what the user is buying.
 - Packaging shows 제조번호 (batch) and either 사용기한 (expiry) or 제조일자 (manufacture date). Know which one you are reading.
-- Counterfeits of popular K-beauty products are common on overseas marketplaces. Olive Young Global and brand official stores are the safe references.
+- Counterfeits of popular K-beauty products are common on overseas marketplaces. Olive Young Global and brand official stores are the safe references. Many brands also offer their own authenticity check (QR code or app).
+- For foreign products sold *in* Korea, check whether the listing is 정식수입 (official import) or 병행수입 / 해외직구 (parallel import or direct purchase). Formula and labelling can differ. Search `<brand> 식약처 회수` for recalls of imported versions.
+- Hangul for a non-Korean brand: try the official Korean spelling, the Sino-Korean reading of any Chinese characters, and a phonetic transliteration.

@@ -6,7 +6,8 @@ You already know the basics. These are the traps a quick look often misses.
 
 - **Solution vs pure concentration.** "30% <active>" may mean 30% of a raw-material *solution* that is itself only partly active, so the real active content is far lower. Ask which one the label means.
 - **Fairy-dust ingredients.** Gold, caviar, stem cells, rare flowers or "collagen" near the end of the INCI list = marketing amounts. INCI lists go by descending order down to 1%, then any order after that.
-- **Hero ingredient below the preservative.** If the advertised active comes after phenoxyethanol (usually ≤1%), it is present at under 1%.
+- **Hero ingredient below the preservative.** If the advertised active comes after phenoxyethanol (usually ≤1%), it is present at under 1%. In K-beauty, 1,2-hexanediol often plays the same role as a rough 1–2% marker.
+- **Cross-border legality.** An ingredient legal in one country can be banned in another, and imported versions do get recalled. Check the buyer's market regulator.
 - **Base matters more than the hero.** Heavy occlusives (petrolatum, mineral oil, waxes, some silicones), alcohol (alcohol denat.) and fragrance or essential oils often decide whether it suits oily or sensitive skin.
 - **Priorities.** For most people, sunscreen > gentle cleansing and moisturising > expensive "repair" creams. Say so when a pricey cream is sold as a cure-all.
 - **Dates.** Check whether the date shown is manufacture or expiry, and look for the period-after-opening symbol.
