@@ -1,6 +1,6 @@
 # United States playbook
 
-Language: English.
+Language: English. Search engine: Google. Add `reddit` to a query to find real user discussion.
 
 ## Where locals actually look
 

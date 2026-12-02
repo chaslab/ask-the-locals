@@ -2,16 +2,19 @@
 
 Language: Simplified Chinese (简体中文). Always search the Chinese brand name (中文名) as well as any Latin name. Many brands have a distinct Chinese name, and Chinese shoppers search by it.
 
+Search engine: **Baidu 百度** (baidu.com) for Chinese-language results. Google indexes Chinese social platforms poorly, so use a Chinese query on Baidu, or `site:` searches, to reach them.
+
 ## Where locals actually look
 
 | Purpose | Site | Notes |
 |---|---|---|
+| **Where most people check first today** | Xiaohongshu 小红书 (xiaohongshu.com, "RED") | The main place Chinese shoppers look up a product before buying. It has lots of sponsored posts (广告 / 合作 / 种草), so: search `<品牌> 避雷`, `<品牌> 踩雷`, `<品牌> 真实测评`; prefer ordinary accounts with few followers; **read the comments**, where the real complaints often are. Needs login and blocks bots, so use `site:xiaohongshu.com` snippets. |
+| Short-video reviews and live sales | Douyin 抖音, Kuaishou 快手 | Huge sales channel. Watch for 直播间 (live-stream) "deep discounts" off an inflated list price. |
 | Main stores, sales volume, Q&A | JD.com 京东 (jd.com), Tmall 天猫 / Taobao 淘宝 (tmall.com, taobao.com), Pinduoduo 拼多多 | Official flagship = 官方旗舰店 / 自营. "已售 10万+" sales counts and 追评 (follow-up reviews) are useful. Pages often need login: use search snippets. |
-| Honest long-form reviews | Zhihu 知乎 (zhihu.com) | Q&A. Search `<品牌> 怎么样`, `<品牌> 智商税`. Beware answers that end in a purchase link (带货). Blocks bots (403), so use `site:zhihu.com` snippets. |
+| Long-form Q&A | Zhihu 知乎 (zhihu.com) | Less central than it used to be, but still useful for detailed answers. Search `<品牌> 怎么样`, `<品牌> 智商税`. Beware answers that end in a purchase link (带货). Blocks bots (403). |
 | Deals and real buyer reports | SMZDM 什么值得买 (smzdm.com) | Price history, deal posts, and 晒单 (buyer posts) with comments. Strong for electronics and appliances. **Bot-friendly**: the best source for real dated prices. |
 | Community, anti-hype groups | Douban 豆瓣 (douban.com) groups (小组), Baidu Tieba 百度贴吧 | Douban groups are often blunt about scams and 假洋牌. Douban search is rendered by JavaScript, so use `site:douban.com` snippets. |
 | Ingredient lists | Meili Xiuxing 美丽修行 (bevol.cn), NMPA filing page | Full ingredient list with safety notes. |
-| Lifestyle / beauty buzz | Xiaohongshu 小红书 (xiaohongshu.com, "RED") | Heavily sponsored. Use it to gauge buzz, not truth. Search `<品牌> 避雷`, `<品牌> 踩雷`, and look for posts by ordinary accounts. |
 | Video reviews and teardowns | Bilibili 哔哩哔哩 (bilibili.com), Douyin 抖音 | Bilibili teardown and lab-test channels are good for electronics and cosmetics ingredient tests. |
 | Restaurants and local shops | Dianping 大众点评 / Meituan 美团 | See `category-traps.md` for fake-review signs. |
 | Price history | Manmanbuy 慢慢买 (manmanbuy.com), SMZDM | Check whether a "discount" is real. |
@@ -41,4 +44,4 @@ Language: Simplified Chinese (简体中文). Always search the Chinese brand nam
 
 - 假洋牌 (fake-foreign brands) are common. Classic pattern: Chinese company, shell company in Japan/Korea/Europe, foreign-language packaging, made by a Chinese contract factory (代工厂). Read the back label: 生产企业 / 受托生产企业 / 委托方 / 原产国.
 - 跨境 (cross-border e-commerce) listings may carry no Chinese registration. That is legal, but there is less recourse if something goes wrong.
-- For a non-Chinese user checking a Chinese brand: Chinese reviewers are usually the most detailed source, especially on SMZDM, Zhihu and Bilibili. A Chinese brand marketed abroad as "German engineering" or similar is worth flagging.
+- For a non-Chinese user checking a Chinese brand: Chinese reviewers are usually the most detailed source, especially on Xiaohongshu (comments), SMZDM, Bilibili and Zhihu. A Chinese brand marketed abroad as "German engineering" or similar is worth flagging.

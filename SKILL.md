@@ -37,6 +37,8 @@ From the photo, link or text, get:
 
 Load the playbook for the **home country** and for the **user's country**. Each one lists the sites locals actually use, which of those block bots, and the words locals actually search with. Use them; don't guess.
 
+**Search like a local:** use the local language *and* the search engine locals use. For example, Baidu for China, Naver for Korea, Google or Yahoo! JAPAN for Japan. A Korean brand searched in Chinese on a Chinese engine finds nothing useful.
+
 `references/countries/` contains `china.md`, `japan.md`, `korea.md`, `usa.md` and `europe.md`. Also skim `references/category-traps.md`.
 
 If you only have this file as a link, fetch the others from

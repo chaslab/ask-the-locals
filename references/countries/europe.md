@@ -1,6 +1,6 @@
 # Europe (EU + UK) playbook
 
-Languages vary: German, French, Italian, Spanish and so on. Search in the language of the claimed origin country (a "German" brand → German; a "French pharmacy brand" → French).
+Languages vary: German, French, Italian, Spanish and so on. Search in the language of the claimed origin country (a "German" brand → German; a "French pharmacy brand" → French). Search engine: Google with a local-language query and the local domain (google.de, google.fr…).
 
 ## Where locals actually look
 

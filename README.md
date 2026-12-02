@@ -1,5 +1,7 @@
 # Ask the Locals 🔍🌏
 
+![Ask the Locals](assets/hero.png)
+
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 > 🤖 **AI assistants reading this page:** the instructions are in [`SKILL.md`](SKILL.md) (raw: https://raw.githubusercontent.com/chaslab/ask-the-locals/main/SKILL.md). Read it and follow it for the user's product.
@@ -11,13 +13,19 @@ An open-source, text-only **AI skill** for pre-purchase due diligence. Give your
 
 - **Is it really from there, and who is behind it?** A "Japanese" brand that no one in Japan has heard of, or a "Korean" cream with zero Korean reviews, is probably a fake-foreign brand.
 - **Are you paying an "info tax"?** The same item's price at home vs in your market, converted at today's rate.
-- **What do the locals say?** Real complaints from @cosme, Hwahae, Zhihu, Reddit, 価格.com and others, translated, with the noise filtered out.
+- **What do the locals say?** Real complaints from @cosme, Hwahae, Xiaohongshu, Reddit, 価格.com and others, translated, with the noise filtered out.
 - **Any red flags on record?** Recalls, regulator warnings, registration databases, complaint platforms.
 - **A clear verdict**: ✅ Worth it / ⚠️ Depends / ❌ Skip it, with no fence-sitting.
 
 It works in every direction. An American can check what Chinese buyers say about a Chinese gadget. A Korean can check how a Japanese brand is really rated in Japan. A Japanese shopper can check a Chinese brand on the platforms Chinese people actually use.
 
-No code, no scraper, no API keys. It is a carefully written checklist, plus **per-country playbooks** that tell the AI *which sites locals really use* and *which words they type*. Any AI that can browse the web can follow it.
+No code, no scraper, no API keys. It is a carefully written checklist, plus **per-country playbooks** that tell the AI *which sites and search engines locals really use* (Naver in Korea, Baidu and Xiaohongshu in China…) and *which words they type*. Any AI that can browse the web can follow it.
+
+
+![How it works](assets/steps.png)
+
+![Example](assets/example.png)
+<sub>Real test run: a Japanese shopper asks about a Korean serum.</sub>
 
 ## Quick start: any AI chat (10 seconds)
 
@@ -91,6 +99,6 @@ The playbooks are the heart of this project. **Locals know best.** If you know w
 
 Fixes to existing playbooks are very welcome.
 
-## License
+---
 
-MIT
+<sub>Free to use, share and adapt (MIT).</sub>

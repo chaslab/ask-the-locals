@@ -2,6 +2,8 @@
 
 Language: Korean (한국어). Search the Hangul brand name (e.g. `라운드랩`, `토리든`). A "K-beauty" brand with no Hangul presence in Korea is a red flag.
 
+Search engine: **Naver 네이버** (naver.com) is where Koreans search. Blogs, Cafe communities, shopping and Knowledge iN all live there, and Google sees little of it. Use a Korean query on Naver (or `site:blog.naver.com` on Google if Naver blocks you). Daum is second.
+
 ## Where locals actually look
 
 | Purpose | Site | Notes |
