@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+> 🤖 **AI assistants reading this page:** the instructions are in [`SKILL.md`](SKILL.md) (raw: https://raw.githubusercontent.com/chaslab/ask-the-locals/main/SKILL.md). Read it and follow it for the user's product.
+
 > Every product has a home country, and the people there already know the truth about it.
 > This skill makes your AI go ask them.
 
